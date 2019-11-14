@@ -1,6 +1,6 @@
 RoveComm is a Udp wrapper protocol used in a local, distributive network to enable efficient connectivity and control over multiple IOT modules on a single system. RoveComm is tailored specifically toward telemetry and system control. Each packet consists of an array of data types (uint8, int, uint16, int16, or int32) with a unique 2-byte data id which represents the meaning of the data sent.
 # Packet Header
-RoveComm utilizes 4-byte a header which contains the following information to communicate a packet's contents:
+RoveComm utilizes a 4-byte header which contains the following information to communicate a packet's contents:
 1. Data ID       -uint16
 2. Data Type     -enum uint8
 3. Data Size     -uint8
